@@ -1,0 +1,325 @@
+* {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+  /* color: #1e90ff; */
+  /* font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal; */
+}
+
+body {
+  background-color: #c7cce2;
+}
+
+/* navbar section */
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #1e90ff;
+  transition: .4s;
+}
+.navbar .navbar-brand:hover,
+.navbar .nav-link:hover {
+  color: black;
+  opacity: 0.8;
+}
+
+/* smoother collapse animation */
+.navbar-collapse {
+  transition: height 0.6s ease, opacity 0.4s ease;
+}
+
+/* fade-in effect */
+.navbar-collapse.collapsing {
+  opacity: 0;
+}
+
+.navbar-collapse.show {
+  opacity: 1;
+}
+
+.custom-toggler {
+  border: none;
+  padding: 0.5rem;
+}
+
+.custom-toggler span {
+  display: block;
+  width: 26px;
+  height: 6px;
+  margin: 6px 0;
+  background-color: #6b4f3f; 
+  transition: 0.4s ease;
+  transform-origin: center
+
+}
+/* to animate the hamburger to cross  */
+.custom-toggler[aria-expanded="true"] span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.custom-toggler[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.custom-toggler[aria-expanded="true"] span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* end navbar section */
+
+/* header section */
+.card-img-overlay{ 
+padding-bottom: 16rem;
+}
+.card-img-overlay .card-title {
+  font-size: 8rem;
+  font-weight: 700;
+  color: hsla(229, 32%, 83%, 0.812);
+}
+
+.card-img-overlay .card-text {
+  font-size: 2.25rem; 
+  color: hsla(229, 32%, 83%, 0.812);
+}
+.card-img::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.3);
+  z-index: 1;
+}
+.card-img-overlay { z-index: 2; }
+.card-img-overlay .card-title {
+  font-size: 8rem;
+}
+
+.card-img-overlay .card-text {
+  font-size: 2.25rem;
+}
+
+@media (max-width: 992px) {
+  .card-img-overlay .card-title {
+    font-size: 4rem;
+  }
+}
+
+@media (max-width: 568px) {
+  .card-img-overlay .card-title {
+    font-size: 2.2rem;
+  }
+
+  .card-img-overlay .card-text {
+    font-size: 1rem;
+  }
+}
+
+/* end header section */
+
+
+/* card section */
+ .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+ .card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  /* Important: hide overflow so image doesn’t spill */
+   overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-text{ 
+  color: #1e90ff;
+}
+
+/* Effect: image slightly zooms on hover
+Feel: modern, smooth, not aggressive */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.08);
+}
+/* end card section */
+
+/* carsouel section  */
+ 
+
+/* This:
+
+Locks the carousel height
+
+Crops images instead of resizing
+
+Eliminates twitching completely */
+
+.carousel-item {
+  height: 450px; /* choose what fits your design */
+    transition: transform 0.8s ease-in-out;
+}
+
+.carousel-item img {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* This:
+Clips the images to the rounded shape
+Prevents square corners from showing during slide transitions */
+.carousel {
+  border-radius: 20px;      
+  overflow: hidden;        
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18); 
+}
+
+
+.carousel-item img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 50px;
+}
+
+/* This gives  soft circular arrows instead of harsh defaults. */
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 60% 60%;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  padding: 20px;
+}
+
+.carousel-indicators li {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.carousel-indicators .active {
+  background-color: #fff;
+}
+
+/* end carsouel section  */
+
+/* footer section */
+footer {
+  color: #1e90ff !important;
+  background: #f8f9fa; 
+  padding-top: 2rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+
+
+footer .btn-floating {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+footer .btn-floating:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+footer i {
+  font-size: 1.1rem;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+footer .btn-floating:hover i {
+  color: #cfa75e; 
+}
+
+.footer-bottom {
+  background: rgba(0, 0, 0, 0.04);
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.footer-bottom a {
+  color: #444;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.fa-facebook-f { color: #1877f2; }
+.fa-google { color: #db4437; }
+.fa-instagram { color: #e4405f; }
+
+
+/* end footer section */
+
+/* register page  */
+.Signo {
+  color: #fff;
+  background-color:  #1e90ff ;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+  padding: 60px;
+  border-radius: 25% 10% 25% 10%;
+}
+
+@media (max-width: 568px) {
+  .Signo {
+    padding: 30px;
+    border-radius: 20% 20% 20% 20%;
+  }
+}
+
+.ho{ 
+   transition: 0.6s ease;
+}
+
+.ho:hover {
+  transform: scale(1.06);
+}
+
+.k{ 
+  transition: 0.6s ease;
+}
+.k:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transform: scale(1.02);
+}
+
+
+.woo{ 
+   transition: 0.6s ease;
+}
+
+.woo:hover {
+  color: #fff;
+  transform: scale(1.06);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
